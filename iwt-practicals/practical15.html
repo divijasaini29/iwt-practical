@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Today</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f8;
+}
+
+/* Header */
+header {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 2vh 3vw;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+/* Navigation */
+nav {
+    background: #e63946;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Breaking News */
+.breaking {
+    background: #ffe0e0;
+    padding: 12px;
+    text-align: center;
+    margin: 2vh 3vw;
+}
+
+/* News Heading */
+h2 {
+    color: #14213d;
+    text-align: center;
+    margin: 20px;
+}
+
+/* News Cards */
+.news-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 2vh 3vw;
+}
+
+.news-card {
+    background: white;
+    width: 30%;
+    min-width: 220px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+.news-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.news-card h3 {
+    color: #14213d;
+    padding: 10px;
+}
+
+.news-card p {
+    padding: 0 10px 15px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.category {
+    color: #e63946;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Trending */
+.trending {
+    background: #e8edf5;
+    margin: 20px 3vw;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.trending li {
+    margin: 8px 20px;
+}
+
+/* Footer */
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .news-card {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .news-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📰 NEWS TODAY</h1>
+    <p>Your Daily Source of Information</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#national">National</a>
+    <a href="#technology">Technology</a>
+    <a href="#sports">Sports</a>
+    <a href="#trending">Trending</a>
+</nav>
+
+<div class="breaking" id="home">
+    <b>BREAKING NEWS:</b> Stay Updated With Latest Headlines!
+</div>
+
+<h2>TOP STORIES</h2>
+
+<section class="news-container">
+
+    <div class="news-card" id="national">
+        <img src="education.jpg" alt="Education">
+        <div class="category">EDUCATION</div>
+        <h3>Digital Learning Is Growing</h3>
+        <p>Technology is creating new learning opportunities for students.</p>
+    </div>
+
+    <div class="news-card" id="technology">
+        <img src="ai.jpg" alt="Artificial Intelligence">
+        <div class="category">TECHNOLOGY</div>
+        <h3>Artificial Intelligence on the Rise</h3>
+        <p>AI is transforming industries and everyday life.</p>
+    </div>
+
+    <div class="news-card" id="sports">
+        <img src="sports.jpg" alt="Sports">
+        <div class="category">SPORTS</div>
+        <h3>Young Athletes Shine</h3>
+        <p>Players inspire people through dedication and teamwork.</p>
+    </div>
+
+    <div class="news-card">
+        <img src="environment.jpg" alt="Environment">
+        <div class="category">ENVIRONMENT</div>
+        <h3>A Greener Tomorrow</h3>
+        <p>Communities are working towards a cleaner environment.</p>
+    </div>
+
+    <div class="news-card">
+        <img src="business.jpg" alt="Business">
+        <div class="category">BUSINESS</div>
+        <h3>Startups Bring New Ideas</h3>
+        <p>Young entrepreneurs are introducing creative solutions.</p>
+    </div>
+
+    <div class="news-card">
+        <img src="science.png" alt="Science">
+        <div class="category">SCIENCE</div>
+        <h3>New Scientific Discoveries</h3>
+        <p>Research continues to improve our understanding of the world.</p>
+    </div>
+
+</section>
+
+<section class="trending" id="trending">
+    <h2>🔥 TRENDING HEADLINES</h2>
+    <ul>
+        <li>Latest technology trends</li>
+        <li>New educational opportunities</li>
+        <li>Young entrepreneurs making a difference</li>
+    </ul>
+</section>
+
+<footer>
+    <h3>NEWS TODAY</h3>
+    <p>Stay Informed, Stay Updated!</p>
+    <p>© 2026 News Today</p>
+</footer>
+
+</body>
+</html>

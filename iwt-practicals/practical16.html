@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Coffee Shop</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #fff5eb;
+        }
+
+        header {
+            background-color: #593a2b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #8b5e3c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        /* Pseudo-class */
+        nav a:hover {
+            color: yellow;
+        }
+
+        .main {
+            text-align: center;
+            padding: 35px;
+        }
+
+        .main h2::before {
+            content: "☕ ";
+        }
+
+        .main h2::after {
+            content: " ☕";
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #aaa;
+        }
+
+        /* Pseudo-class */
+        .item:hover {
+            background-color: #f5dfc9;
+        }
+
+        /* Pseudo-element */
+        .item h3::after {
+            content: " ★";
+            color: orange;
+        }
+
+        button {
+            background-color: #593a2b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        button:active {
+            background-color: green;
+        }
+
+        footer {
+            background-color: #593a2b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        footer p::after {
+            content: " ♥";
+            color: pink;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Coffee Shop</h1>
+        <p>Fresh Coffee, Happy Moments!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="main">
+        <h2>Welcome to Our Coffee Shop</h2>
+        <p>Enjoy delicious coffee and tasty snacks
+        in a comfortable environment.</p>
+        <button>Order Now</button>
+    </div>
+
+    <h2 style="text-align:center;">Our Special Menu</h2>
+
+    <div class="menu" id="menu">
+
+        <div class="item">
+            <h3>Cappuccino</h3>
+            <p>Rich coffee with creamy milk.</p>
+            <h4>Price: ₹120</h4>
+            <button>Order</button>
+        </div>
+
+        <div class="item">
+            <h3>Cold Coffee</h3>
+            <p>Refreshing chilled coffee.</p>
+            <h4>Price: ₹100</h4>
+            <button>Order</button>
+        </div>
+
+        <div class="item">
+            <h3>Chocolate Cake</h3>
+            <p>Delicious and soft chocolate cake.</p>
+            <h4>Price: ₹80</h4>
+            <button>Order</button>
+        </div>
+
+    </div>
+
+    <footer id="contact">
+        <p>Visit Us Today | Thank You!</p>
+        <p>Contact: coffeeshop@gmail.com</p>
+    </footer>
+
+</body>
+</html>

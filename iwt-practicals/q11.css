@@ -1,0 +1,302 @@
+
+/* Element Selector */
+header {
+    background-color: #292044;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Class Selector */
+header h2 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+/* Attribute Selector */
+button[type="button"] {
+    cursor: pointer;
+}
+
+/* Pseudo-class Selector */
+.box:hover {
+    background-color: #e9dfff;
+}
+
+/* Descendant Selector */
+.box p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #292044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+
+/* Text Styling */
+footer p {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Services Section */
+.services {
+    background-color: #f4f0fa;
+    padding: 30px;
+    text-align: center;
+}
+
+.services h2 {
+    color: #50377d;
+    font-size: 28px;
+}
+
+.subheading {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Tips Section */
+.tips {
+    background-color: white;
+    padding: 30px;
+}
+
+.tips h2 {
+    color: #50377d;
+    text-align: center;
+    font-size: 27px;
+}
+
+.tips ul {
+    background-color: #f4f0fa;
+    padding: 25px 45px;
+    line-height: 2;
+    color: #444;
+    font-size: 16px;
+}
+
+/* Inspiration Section */
+.inspiration {
+    background-color: #50377d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.inspiration h2 {
+    font-size: 28px;
+}
+
+.inspiration p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.inspiration h3 {
+    color: orange;
+}
+
+/* Contact Section */
+.contact {
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #50377d;
+    margin: 20px;
+}
+
+.contact h2 {
+    color: #50377d;
+    font-size: 27px;
+}
+
+.contact p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* FINAL PRINT LAYOUT - 3 PAGES */
+
+@page {
+    size: A4;
+    margin: 8mm;
+}
+
+@media print {
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-size: 11px;
+    }
+
+    /* Header */
+    header {
+        padding: 8px;
+    }
+
+    header h2 {
+        font-size: 19px;
+        margin: 5px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 20px 15px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+        margin: 10px;
+    }
+
+    .hero p {
+        font-size: 12px;
+        margin: 8px;
+    }
+
+    /* About */
+    #about {
+        padding: 12px;
+    }
+
+    #about h2 {
+        margin: 8px;
+        font-size: 20px;
+    }
+
+    #about p {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    /* Content Cards */
+    .content {
+        padding: 12px;
+    }
+
+    .content h2 {
+        font-size: 21px;
+        margin: 10px;
+    }
+
+    .box {
+        width: 85%;
+        padding: 10px;
+        margin: 8px auto;
+        border-width: 1px;
+    }
+
+    .box h3 {
+        font-size: 14px;
+        margin: 5px;
+    }
+
+    .box p {
+        font-size: 11px;
+        margin: 5px;
+        line-height: 1.3;
+    }
+
+    /* Services */
+    .services {
+        padding: 15px;
+        break-before: auto;
+        page-break-before: auto;
+    }
+
+    .services h2 {
+        font-size: 21px;
+        margin: 10px;
+    }
+
+    .services .box {
+        padding: 9px;
+        margin: 7px auto;
+    }
+
+    /* Tips */
+    .tips {
+        padding: 15px;
+    }
+
+    .tips h2 {
+        font-size: 21px;
+        margin: 8px;
+    }
+
+    .tips ul {
+        padding: 12px 30px;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    /* Inspiration */
+    .inspiration {
+        padding: 20px;
+    }
+
+    .inspiration h2 {
+        font-size: 21px;
+        margin: 8px;
+    }
+
+    .inspiration p {
+        font-size: 12px;
+        margin: 8px;
+    }
+
+    /* Contact */
+    .contact {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .contact h2 {
+        font-size: 21px;
+        margin: 8px;
+    }
+
+    .contact p {
+        font-size: 11px;
+        line-height: 1.4;
+        margin: 5px;
+    }
+
+    /* Activities */
+    .activities {
+        padding: 15px;
+    }
+
+    .activity-box {
+        padding: 8px;
+        margin: 7px auto;
+    }
+
+    /* Footer */
+    footer {
+        padding: 12px;
+        margin: 0;
+        font-size: 10px;
+        break-before: auto;
+        page-break-before: auto;
+    }
+
+    /* Avoid splitting small sections */
+    .box, .activity-box, .info-box {
+        break-inside: avoid;
+    }
+
+    button {
+        display: none;
+    }
+}
+
+

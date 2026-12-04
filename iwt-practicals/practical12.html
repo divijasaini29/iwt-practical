@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #263b63;
+            text-align: center;
+        }
+
+        /* ID Selector */
+        #profile {
+            background-color: white;
+            width: 70%;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        /* Class Selector */
+        .info {
+            background-color: #e8f0ff;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #7895c5;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        /* Combined Selector */
+        .info p {
+            color: #344c70;
+            font-size: 16px;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: gray;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #special {
+            color: purple;
+        }
+
+        /* Inheritance */
+        .details {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        button {
+            background-color: #263b63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #456da8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div id="profile">
+
+        <h2>Personal Information</h2>
+          <img src="divijapic.jpeg" alt="profilepic" width="200" height="200" align="right">
+        <div class="info">
+            <p><b>Name:</b> Divija</p>
+            <p><b>Course:</b> B.Tech CSE</p>
+            <p><b>Semester:</b> First</p>
+            <p><b>College:</b> Chitkara University</p>
+        </div>
+
+        <h2>About Me</h2>
+
+        <div class="details">
+            I am a computer science student interested in
+            programming, web development and technology.
+            I enjoy learning new skills and working on projects.
+        </div>
+
+        <h2>My Interests and Career Goals</h2>
+
+        <p>I enjoy learning new programming concepts and solving problems.</p>
+
+        <p class="highlight">
+              My hobbies include reading books, listening to music
+    and exploring new technologies.
+        </p>
+
+        <p class="highlight" id="special">
+             My goal is to become a skilled software developer
+    and create useful applications.
+        </p>
+
+        <h2>Contact Information</h2>
+
+        <label>Enter Your Name:</label><br><br>
+        <input type="text" placeholder="Your name">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
